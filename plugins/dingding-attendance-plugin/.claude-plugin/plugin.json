@@ -1,0 +1,8 @@
+{
+  "name": "dingding-attendance-plugin",
+  "description": "钉钉排班与考勤数据获取插件，支持中国员工（钉钉排班计划）与韩国员工（实际打卡记录）的合并查询与 JSON 输出。",
+  "version": "1.0.0",
+  "author": {
+    "name": "liujie"
+  }
+}

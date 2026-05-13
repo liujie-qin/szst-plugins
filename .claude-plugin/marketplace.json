@@ -1,0 +1,21 @@
+{
+  "name": "szst-plugins",
+  "description": "SZST 内部工具插件市场，包含钉钉排班考勤、SZST 数据分析等业务技能。",
+  "owner": {
+    "name": "liujie",
+    "email": "liujie940829@outlook.com"
+  },
+  "plugins": [
+    {
+      "name": "dingding-attendance-plugin",
+      "source": "./plugins/dingding-attendance-plugin",
+      "description": "钉钉排班与考勤数据获取。支持中国员工排班（钉钉开放平台 API）与韩国员工实际考勤（内部封装接口）的合并查询，输出 JSON 文件到桌面。",
+      "version": "1.0.0",
+      "author": {
+        "name": "liujie"
+      },
+      "category": "productivity",
+      "keywords": ["钉钉", "排班", "考勤", "韩国", "HR", "attendance"]
+    }
+  ]
+}
